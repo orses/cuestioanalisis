@@ -22,16 +22,16 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "chart.js": "^4.5.1",
+    "chart.js": "^4.6.3",
     "clsx": "^2.1.1",
-    "jszip": "^3.10.1",
-    "lucide-react": "^1.25.0",
-    "papaparse": "^5.5.4",
-    "react": "^19.2.8",
-    "react-chartjs-2": "^5.3.1",
-    "react-dom": "^19.2.8",
-    "recharts": "^3.10.0",
-    "tailwind-merge": "^3.5.0"
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.88.0",
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-chartjs-2": "^6.0.0",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
